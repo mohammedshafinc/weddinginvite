@@ -90,6 +90,8 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:calc(80px + env(safe-area-inset-top)) 0 110px;
   background:radial-gradient(ellipse 80% 100vh at 50% 45vh,#fbf7f0 0%,var(--cream) 55%,#ebe0cf 100%) no-repeat #ebe0cf;
   background:radial-gradient(ellipse 80% 100svh at 50% 45svh,#fbf7f0 0%,var(--cream) 55%,#ebe0cf 100%) no-repeat #ebe0cf}
+/* let the bottom-left flowers spill over into the certificate page */
+.sec.hero{overflow-x:clip;overflow-y:visible;z-index:5}
 .hero::before{content:"";position:absolute;inset:14px;border:1px solid rgba(184,137,59,.35);pointer-events:none;border-radius:4px}
 .bismillah{width:min(70vw,330px);width:min(70cqw,330px);filter:drop-shadow(0 1px 0 rgba(255,255,255,.6)) drop-shadow(0 2px 6px rgba(120,80,20,.25))}
 .trans{font-style:italic;font-size:16px;color:#6b5a4c;margin-top:14px}
