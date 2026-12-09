@@ -141,18 +141,15 @@
       <div class="cert-foot">
         <img class="bfl bfl-1" src="assets/flower.png" alt="" />
         <img class="bfl bfl-2" src="assets/flower.png" alt="" />
-        <img class="bfl bfl-3" src="assets/flower.png" alt="" />
         <img class="couple" src="assets/couple.png" alt="Illustration of the bride and groom holding hands" />
       </div>
     </div>
   </section>
 
-  <!-- ============ SECTION 3 · SAVE THE DATE / DETAILS / RSVP ============ -->
-  <section id="s3" class="sec details">
-    <div class="glow" aria-hidden="true"></div>
+  <!-- ============ SECTION 3 · SAVE THE DATE / DETAILS ============ -->
+  <section id="s3" class="sec page details">
     <div class="col">
-      <p class="eyebrow light s3-up">Insha Allah</p>
-      <h2 class="script-h s3-up">Save the Date</h2>
+      <p class="eyebrow s3-up">Save the date</p>
 
       <div class="countdown s3-up" id="countdown">
         <div class="cd"><b data-u="d">00</b><span>Days</span></div>
@@ -162,40 +159,96 @@
       </div>
       <p class="cd-done" id="cd-done" hidden>Alhamdulillah — the blessed day is here.</p>
 
-      <div class="event s3-card">
-        <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
-        <h3>The Nikkah</h3>
-        <div class="ev-row">
-          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
-          <div><b>Thursday, 24 December 2026</b><span id="ev-time"></span></div>
-        </div>
-        <div class="ev-row">
-          <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <div><b id="ev-venue"></b><span id="ev-addr"></span></div>
-        </div>
-        <div class="ev-btns">
-          <a class="btn" id="map-btn" target="_blank" rel="noopener">View on map</a>
-          <a class="btn ghost" id="cal-btn" target="_blank" rel="noopener">Add to calendar</a>
-        </div>
+      <div class="orn s3-up" aria-hidden="true">
+        <svg viewBox="0 0 220 20"><path d="M2 10 H88 M132 10 H218" /><path d="M110 2 L118 10 L110 18 L102 10 Z" /><circle cx="94" cy="10" r="2"/><circle cx="126" cy="10" r="2"/></svg>
       </div>
 
-      <div class="rsvp s3-card">
-        <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
-        <h3>RSVP</h3>
-        <p>Will you be joining us?</p>
+      <div class="event">
+        <h2 class="script-h s3-up">The Nikkah</h2>
+
+        <div class="ev-block s3-up">
+          <p class="ev-label">When</p>
+          <p class="ev-main">Thursday, 24 December 2026</p>
+          <p class="ev-sub" id="ev-time"></p>
+        </div>
+
+        <div class="ev-block s3-up">
+          <p class="ev-label">Where</p>
+          <p class="ev-main ev-venue" id="ev-venue"></p>
+          <p class="ev-sub" id="ev-addr"></p>
+        </div>
+
+        <p class="ev-links s3-up">
+          <a class="tlink" id="map-btn" target="_blank" rel="noopener">Get directions</a>
+          <a class="tlink" id="cal-btn" target="_blank" rel="noopener">Add to calendar</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 4 · RSVP / CLOSING ============ -->
+  <section id="s4" class="sec page closing">
+    <div class="col">
+      <div class="rsvp s3-up">
+        <h2 class="script-h">Kindly reply</h2>
+        <p class="rsvp-q">Will you be joining us on our special day?</p>
         <div class="rsvp-btns">
-          <button class="btn" data-rsvp="yes" type="button">Yes, Insha Allah!</button>
-          <button class="btn ghost" data-rsvp="no" type="button">Sorry, I can't make it</button>
+          <button class="rbtn" data-rsvp="yes" type="button">Joyfully attending</button>
+          <button class="rbtn" data-rsvp="no" type="button">Regretfully decline</button>
         </div>
         <p class="rsvp-msg" id="rsvp-msg" aria-live="polite"></p>
       </div>
 
-      <footer class="foot s3-up">
-        <div class="orn light" aria-hidden="true">
-          <svg viewBox="0 0 220 20"><path d="M2 10 H88 M132 10 H218" /><path d="M110 2 L118 10 L110 18 L102 10 Z" /><circle cx="94" cy="10" r="2"/><circle cx="126" cy="10" r="2"/></svg>
-        </div>
-        <p class="foot-names"><b class="capA">A</b>nsib <span>&amp;</span> Shana</p>
-        <p class="foot-note">Your prayers and presence are the most precious gift to us.</p>
+      <footer class="foot">
+        <p class="insha s3-up" lang="ar" dir="rtl">إن شاء الله</p>
+
+        <svg class="bouquet s3-up" viewBox="0 0 160 200" aria-hidden="true">
+          <defs>
+            <g id="bq-fl">
+              <ellipse cx="0" cy="-9" rx="5.2" ry="9"/>
+              <ellipse cx="0" cy="-9" rx="5.2" ry="9" transform="rotate(60)"/>
+              <ellipse cx="0" cy="-9" rx="5.2" ry="9" transform="rotate(120)"/>
+              <ellipse cx="0" cy="-9" rx="5.2" ry="9" transform="rotate(180)"/>
+              <ellipse cx="0" cy="-9" rx="5.2" ry="9" transform="rotate(240)"/>
+              <ellipse cx="0" cy="-9" rx="5.2" ry="9" transform="rotate(300)"/>
+              <circle r="3.4" class="bq-eye"/>
+            </g>
+            <g id="bq-bud"><path d="M0 0 C-5 -6 -4 -14 0 -18 C4 -14 5 -6 0 0Z"/><path d="M0 0 C-4 -3 -7 -4 -8 -8 M0 0 C4 -3 7 -4 8 -8" class="bq-st"/></g>
+            <path id="bq-leaf" d="M0 0 C6 -6 16 -6 22 -2 C16 2 6 4 0 0Z"/>
+          </defs>
+          <g class="bq-st">
+            <path d="M80 140 C70 115 55 95 42 72"/>
+            <path d="M80 140 C76 110 72 85 66 52"/>
+            <path d="M80 140 C82 105 86 75 92 44"/>
+            <path d="M80 140 C90 112 104 92 118 70"/>
+            <path d="M80 140 C78 118 60 108 30 100"/>
+            <path d="M80 140 C84 118 102 106 132 98"/>
+            <path d="M80 140 C80 115 79 95 79 30"/>
+            <path d="M80 140 L72 190 M80 140 L80 194 M80 140 L88 190"/>
+          </g>
+          <g class="bq-fill">
+            <use href="#bq-leaf" transform="translate(56 100) rotate(200)"/>
+            <use href="#bq-leaf" transform="translate(104 98) rotate(-20)"/>
+            <use href="#bq-leaf" transform="translate(70 80) rotate(235) scale(.8)"/>
+            <use href="#bq-leaf" transform="translate(90 76) rotate(-55) scale(.8)"/>
+            <use href="#bq-fl" transform="translate(66 50)"/>
+            <use href="#bq-fl" transform="translate(93 42) rotate(20) scale(1.1)"/>
+            <use href="#bq-fl" transform="translate(42 70) rotate(-15) scale(.95)"/>
+            <use href="#bq-fl" transform="translate(118 68) rotate(10) scale(.95)"/>
+            <use href="#bq-bud" transform="translate(79 30) scale(1.1)"/>
+            <use href="#bq-bud" transform="translate(30 100) rotate(-70) scale(.9)"/>
+            <use href="#bq-bud" transform="translate(132 98) rotate(70) scale(.9)"/>
+          </g>
+          <g class="bq-st bq-bow">
+            <path d="M80 142 C66 128 48 132 52 144 C56 154 70 148 80 142Z"/>
+            <path d="M80 142 C94 128 112 132 108 144 C104 154 90 148 80 142Z"/>
+            <path d="M80 142 C74 158 66 170 58 180 M80 142 C86 158 94 170 102 180"/>
+          </g>
+          <circle cx="80" cy="142" r="3.2" class="bq-fill"/>
+        </svg>
+
+        <p class="foot-names s3-up"><b class="capA">A</b>nsib <span>&amp;</span> Shana</p>
+        <p class="foot-note s3-up">Your prayers and presence are the most precious gift to us.</p>
       </footer>
     </div>
   </section>

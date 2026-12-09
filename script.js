@@ -6,9 +6,9 @@ const CONFIG = {
   start: "2026-12-24T11:00:00+05:30",  // date + time of the Nikkah (used for countdown & calendar)
   durationHours: 3,
   timeLabel: "",                       // e.g. "11:00 AM onwards" — leave "" to show "Time to be shared soon"
-  venueName: "",                       // e.g. "Al-Noor Convention Centre"
-  venueAddress: "",                    // e.g. "MG Road, Kochi, Kerala"
-  mapUrl: "",                          // Google Maps share link — button hides when empty
+  venueName: "Kalathingal Auditorium",  // e.g. "Al-Noor Convention Centre"
+  venueAddress: "Eriyad, Wandoor",  // e.g. "MG Road, Kochi, Kerala"
+  mapUrl: "https://share.google/5v6b6uTyKvC4Wc8K7",  // Google Maps share link — button hides when empty
   rsvpWhatsApp: "",                    // e.g. "919876543210" (country code, no +). Leave "" for on-page reply only
 };
 
@@ -163,7 +163,7 @@ const heroTl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } })
 // parallax on scroll
 gsap.to(".fl-tr, .fl-tr2", { yPercent: -40, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
 gsap.to(".fl-bl, .fl-bl2", { yPercent: 30, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
-gsap.to(".hero .col", { yPercent: 18, autoAlpha: 0.2, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
+gsap.to(".hero .col", { yPercent: -8, autoAlpha: 0.2, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
 
 /* =========================================================
    COVER · wax seal + doors
@@ -297,14 +297,13 @@ $("#reveal-btn").addEventListener("click", revealDate);
    ========================================================= */
 gsap.utils.toArray(".s3-up").forEach((el) =>
   gsap.from(el, { y: 40, autoAlpha: 0, duration: 1.1, ease: "power3.out", scrollTrigger: { trigger: el, start: "top 88%" } }));
-gsap.utils.toArray(".s3-card").forEach((el) => {
-  gsap.timeline({ scrollTrigger: { trigger: el, start: "top 85%" } })
-    .from(el, { y: 60, autoAlpha: 0, duration: 1.1, ease: "power3.out" })
-    .from($$(".corner", el), { scale: 0, duration: 0.6, stagger: 0.1, ease: "back.out(3)" }, 0.5)
-    .from($$(".ev-row, h3, p, .ev-btns, .rsvp-btns", el), { y: 18, autoAlpha: 0, duration: 0.7, stagger: 0.1, ease: "power2.out" }, 0.4);
-});
-gsap.from(".cd", { y: 30, autoAlpha: 0, scale: 0.9, duration: 0.9, stagger: 0.12, ease: "back.out(1.6)", scrollTrigger: { trigger: ".countdown", start: "top 88%" } });
-gsap.to(".glow", { scale: 1.25, opacity: 0.6, duration: 4, yoyo: true, repeat: -1, ease: "sine.inOut" });
+gsap.from(".cd", { y: 24, autoAlpha: 0, duration: 0.9, stagger: 0.12, ease: "power3.out", scrollTrigger: { trigger: ".countdown", start: "top 88%" } });
+
+// bouquet draws its stems + bow, then the blooms open
+$$(".bouquet .bq-st path").forEach((p) => { const L = p.getTotalLength(); gsap.set(p, { strokeDasharray: L, strokeDashoffset: L }); });
+gsap.timeline({ scrollTrigger: { trigger: ".bouquet", start: "top 88%" } })
+  .to(".bouquet .bq-st path", { strokeDashoffset: 0, duration: 1.6, stagger: 0.05, ease: "power2.inOut" })
+  .from(".bouquet .bq-fill use", { scale: 0, autoAlpha: 0, transformOrigin: "50% 50%", transformBox: "fill-box", duration: 0.8, stagger: 0.08, ease: "back.out(2)" }, 0.8);
 
 (function countdown() {
   const target = new Date(CONFIG.start).getTime();
@@ -347,7 +346,7 @@ gsap.to(".glow", { scale: 1.25, opacity: 0.6, duration: 4, yoyo: true, repeat: -
     show(k);
     const r = b.getBoundingClientRect();
     buzz(20);
-    if (k === "yes") heartBurst(r.left + r.width / 2, r.top + r.height / 2, 20, ["#e3c27e", "#f6f0e6", "#c99a4b"]);
+    if (k === "yes") heartBurst(r.left + r.width / 2, r.top + r.height / 2, 20, ["#7a1f2b", "#b8394b", "#b8893b"]);
     if (CONFIG.rsvpWhatsApp) {
       const t = k === "yes" ? "Assalamu alaikum! Insha Allah I'll be attending the Nikkah of Ansib & Shana." : "Assalamu alaikum! Sorry, I won't be able to attend the Nikkah of Ansib & Shana. Duas for you both.";
       setTimeout(() => open(`https://wa.me/${CONFIG.rsvpWhatsApp}?text=${encodeURIComponent(t)}`, "_blank"), 600);
