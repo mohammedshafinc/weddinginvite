@@ -247,7 +247,6 @@ Promise.race([Promise.all([document.fonts ? document.fonts.ready : 0, paperReady
    SECTION 2 · Nikkah certificate
    ========================================================= */
 const blessWords = splitWords($(".s2-words"));
-const certChars = splitChars($(".s2-chars"));
 gsap.set(".dua", { clipPath: "inset(-10% 0% -10% 100%)" });
 gsap.set(".sig-name", { clipPath: "inset(-30% 100% -30% 0%)" });
 
@@ -256,7 +255,6 @@ gsap.timeline({ scrollTrigger: { trigger: ".cert", start: "top 75%" }, defaults:
   .from(".cfl", { scale: 0, rotation: -80, autoAlpha: 0, duration: 1.6, stagger: 0.2, ease: "back.out(1.4)" }, 0.3)
   .to(".dua", { clipPath: "inset(-10% 0% -10% 0%)", duration: 2, ease: "power2.inOut" }, 0.5)
   .from(blessWords, { autoAlpha: 0, y: 10, filter: "blur(4px)", duration: 0.6, stagger: 0.025 }, 1.6)
-  .from(certChars, { autoAlpha: 0, y: -12, duration: 0.4, stagger: 0.02 }, 2.6)
   .to(".sig-1", { clipPath: "inset(-30% 0% -30% 0%)", duration: 1.6, ease: "power1.inOut" }, 3.3)
   .from(".heart", { scale: 0, autoAlpha: 0, duration: 0.8, ease: "back.out(3)" }, 4.6)
   .to(".sig-2", { clipPath: "inset(-30% 0% -30% 0%)", duration: 2, ease: "power1.inOut" }, 4.9)

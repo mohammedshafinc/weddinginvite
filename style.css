@@ -94,7 +94,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 /* let the bottom-left flowers spill over into the certificate page */
 .sec.hero{overflow-x:clip;overflow-y:visible;z-index:1} /* above page-2 background, below its text */
 .hero::before{content:"";position:absolute;inset:14px;border:1px solid rgba(184,137,59,.35);pointer-events:none;border-radius:4px}
-.bismillah{width:min(70vw,330px);width:min(70cqw,330px);filter:drop-shadow(0 1px 0 rgba(255,255,255,.6)) drop-shadow(0 2px 6px rgba(120,80,20,.25))}
+.bismillah{width:min(70vw,330px);width:min(70cqw,330px);filter:drop-shadow(0 1px 0 rgba(255,255,255,.6)) drop-shadow(0 2px 6px rgba(77,12,24,.2))}
 .trans{font-style:italic;font-size:16px;color:#6b5a4c;margin-top:14px}
 .hero-names{font-weight:400;margin:18px 0 8px;line-height:1}
 .hn{display:block;white-space:nowrap;font-family:var(--script);font-size:clamp(32px,11.8vw,64px);font-size:clamp(32px,11.8cqw,64px);color:var(--ink);padding:0 .2em}
@@ -127,11 +127,11 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .dua{width:min(86%,370px)}
 .blessing{font-family:var(--sans);font-weight:400;font-size:clamp(12.5px,3.4cqw,14px);line-height:1.75;color:#3d2e2a;margin:18px auto 0;max-width:440px}
 .blessing em{font-style:normal;font-weight:500;color:var(--maroon)}
-.certify{font-family:var(--sans);font-size:clamp(11px,3vw,14px);font-size:clamp(11px,3cqw,14px);letter-spacing:.12em;text-transform:uppercase;margin-top:28px;color:var(--ink)}
-.certify .cw{display:inline-block;white-space:nowrap}.certify .c{display:inline-block}
-.sig{margin-top:12px;display:flex;flex-direction:column;align-items:center}
+.sig{margin-top:26px;display:flex;flex-direction:column;align-items:center}
 .sig-name{white-space:nowrap;font-family:var(--sig);font-size:clamp(34px,12vw,64px);font-size:clamp(34px,12cqw,64px);line-height:1.05;color:var(--ink);padding:0 .3em}
-.heart{width:34px;height:auto;fill:#6e1f1f;margin:-2px 0 -6px}
+.heart-sep{display:flex;align-items:center;gap:7px;margin:6px 0 2px}
+.heart-sep::before,.heart-sep::after{content:"";width:12px;height:2.5px;border-radius:2px;background:var(--maroon)}
+.heart{width:28px;height:auto;fill:none;stroke:var(--maroon);stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round;overflow:visible}
 .scratch-wrap{margin-top:22px}
 .scratch-label{font-family:var(--sans);font-size:10.5px;letter-spacing:.2em;white-space:nowrap;text-transform:uppercase;color:var(--maroon);margin-bottom:10px}
 .scratch{position:relative;width:min(100%,300px);height:96px;margin:0 auto;border-radius:48px;overflow:hidden;box-shadow:0 8px 22px -10px rgba(77,12,24,.5)}
@@ -235,7 +235,6 @@ p,h1,h2,h3{text-wrap:balance}
   .fl-bl2{width:26%}
   .cfl-tr{right:-16%}
   .cfl-tr2{right:-15%}
-  .certify{letter-spacing:.08em}
   .eyebrow{letter-spacing:.22em}
   .ev-venue{letter-spacing:.06em}
   .scratch-label{white-space:normal}
