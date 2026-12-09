@@ -1,5 +1,5 @@
 /* =========================================================
-   Nikkah invitation · Shana Binu & Mohammed Ansib
+   Nikkah invitation · Mohammed Ansib & Shana Binu
    Edit the details below — everything else updates itself.
    ========================================================= */
 const CONFIG = {
@@ -74,9 +74,9 @@ function heartBurst(x, y, n = 14, colors = ["#7a1f2b", "#b8893b", "#a83246"]) {
   const f = (d) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
   const q = new URLSearchParams({
     action: "TEMPLATE",
-    text: "Nikkah · Shana & Ansib",
+    text: "Nikkah · Ansib & Shana",
     dates: `${f(s)}/${f(e)}`,
-    details: "Join us for the Nikkah of Shana Binu & Mohammed Ansib. May Allah bless this union.",
+    details: "Join us for the Nikkah of Mohammed Ansib & Shana Binu. May Allah bless this union.",
     location: [CONFIG.venueName, CONFIG.venueAddress].filter(Boolean).join(", "),
   });
   $("#cal-btn").href = "https://calendar.google.com/calendar/render?" + q;
@@ -349,7 +349,7 @@ gsap.to(".glow", { scale: 1.25, opacity: 0.6, duration: 4, yoyo: true, repeat: -
     buzz(20);
     if (k === "yes") heartBurst(r.left + r.width / 2, r.top + r.height / 2, 20, ["#e3c27e", "#f6f0e6", "#c99a4b"]);
     if (CONFIG.rsvpWhatsApp) {
-      const t = k === "yes" ? "Assalamu alaikum! Insha Allah I'll be attending the Nikkah of Shana & Ansib." : "Assalamu alaikum! Sorry, I won't be able to attend the Nikkah of Shana & Ansib. Duas for you both.";
+      const t = k === "yes" ? "Assalamu alaikum! Insha Allah I'll be attending the Nikkah of Ansib & Shana." : "Assalamu alaikum! Sorry, I won't be able to attend the Nikkah of Ansib & Shana. Duas for you both.";
       setTimeout(() => open(`https://wa.me/${CONFIG.rsvpWhatsApp}?text=${encodeURIComponent(t)}`, "_blank"), 600);
     }
   }));

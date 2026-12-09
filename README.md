@@ -1,6 +1,6 @@
 # weddinginvite
 
-Animated Nikkah invitation for Shana Binu & Mohammed Ansib — 24 December 2026.
+Animated Nikkah invitation for Mohammed Ansib & Shana Binu — 24 December 2026.
 
 Mobile-first, built with plain HTML/CSS and GSAP (ScrollTrigger).
 
