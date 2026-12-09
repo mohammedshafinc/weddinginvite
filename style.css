@@ -56,7 +56,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .face-names span{color:var(--maroon);font-size:.7em}
 .face-date{font-family:var(--serif);letter-spacing:.35em;font-size:15px;color:var(--gold);margin-top:6px}
 
-#seal{position:absolute;left:50%;top:58%;width:118px;height:118px;transform:translate(-50%,-50%);z-index:5;border-radius:50%;outline:none}
+#seal{position:absolute;left:50%;top:58%;width:132px;height:132px;transform:translate(-50%,-50%);z-index:5;border-radius:50%;outline:none}
 #seal:focus-visible{box-shadow:0 0 0 3px var(--gold-l)}
 .seal-body{position:absolute;inset:0;border-radius:50%;
   background:radial-gradient(circle at 35% 30%,#b3384a 0%,#8c1d2e 35%,#5d0d1a 75%,#430812 100%);
@@ -64,11 +64,13 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
   display:grid;place-items:center;
   clip-path:polygon(50% 0%,61% 3%,71% 1%,79% 8%,89% 11%,93% 21%,100% 30%,98% 41%,100% 51%,97% 61%,99% 71%,92% 79%,89% 89%,79% 93%,70% 99%,60% 97%,50% 100%,40% 97%,30% 99%,21% 93%,11% 89%,8% 79%,1% 71%,3% 61%,0% 50%,2% 40%,0% 30%,7% 21%,11% 11%,21% 8%,29% 1%,39% 3%)}
 .seal-body::before{content:"";position:absolute;inset:14px;border-radius:50%;border:1.5px dashed rgba(255,210,190,.35)}
-.seal-mono{font-family:var(--script);font-size:44px;color:#f3d6b0;text-shadow:0 1px 0 rgba(0,0,0,.4),0 -1px 0 rgba(255,220,200,.25)}
-.seal-mono i{font-style:normal;font-size:.6em;margin:0 2px;vertical-align:middle}
+.seal-mono{width:80%;height:auto;overflow:visible;filter:drop-shadow(0 1px 0 rgba(0,0,0,.45)) drop-shadow(0 -.5px 0 rgba(255,220,200,.3))}
+.mono-l{font-family:"Playfair Display",Georgia,serif;fill:#f3dcb6;stroke:#f3dcb6;stroke-width:.35}
+.mono-f{fill:none;stroke:#f3dcb6;stroke-width:2.2;stroke-linecap:round}
+.mono-f.thin{stroke-width:1.2}
 .seal-ring{position:absolute;inset:-14px;border-radius:50%;border:1px solid rgba(184,137,59,.6);animation:pulse 2.4s ease-out infinite}
 @keyframes pulse{0%{transform:scale(.85);opacity:.9}100%{transform:scale(1.35);opacity:0}}
-.seal-hint{position:absolute;left:0;right:0;top:calc(58% + 82px);text-align:center;font-family:var(--sans);font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--maroon);z-index:5;animation:blink 2.4s ease-in-out infinite}
+.seal-hint{position:absolute;left:0;right:0;top:calc(58% + 90px);text-align:center;font-family:var(--sans);font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--maroon);z-index:5;animation:blink 2.4s ease-in-out infinite}
 @keyframes blink{50%{opacity:.35}}
 
 /* ---------------- shared ---------------- */

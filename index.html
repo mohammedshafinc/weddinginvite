@@ -22,6 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Allura&family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Mrs+Saint+Delafield&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&text=AS&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body class="locked">
@@ -47,7 +48,12 @@
   <button id="seal" aria-label="Open invitation">
     <span class="seal-ring"></span>
     <span class="seal-body">
-      <span class="seal-mono">S<i>&amp;</i><b class="capA">A</b></span>
+      <svg class="seal-mono" viewBox="4 10 92 92" aria-hidden="true">
+        <text class="mono-l" x="37" y="72" font-size="62" text-anchor="middle">A</text>
+        <text class="mono-l" x="61" y="69" font-size="62" text-anchor="middle">S</text>
+        <path class="mono-f thin" d="M61 49C49 53 34 58 22 57C11 56 9 47 18 44C28 41 41 47 52 54"/>
+        <path class="mono-f" d="M53 66C47 74 49 87 62 90C75 93 87 84 86 72C85 63 77 58 70 60"/>
+      </svg>
     </span>
   </button>
   <p class="seal-hint">Tap the seal to open</p>

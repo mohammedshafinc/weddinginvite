@@ -192,6 +192,16 @@ function openInvite() {
 }
 $("#seal").addEventListener("click", openInvite);
 
+// monogram: letters trace their outline, flourishes draw, then fill in
+gsap.set(".mono-l", { fillOpacity: 0, strokeDasharray: 400, strokeDashoffset: 400 });
+$$(".mono-f").forEach((p) => { const L = p.getTotalLength(); gsap.set(p, { strokeDasharray: L, strokeDashoffset: L }); });
+function drawMonogram() {
+  gsap.timeline()
+    .to(".mono-l", { strokeDashoffset: 0, duration: 1.4, ease: "power1.inOut", stagger: 0.25 })
+    .to(".mono-f", { strokeDashoffset: 0, duration: 1.1, ease: "power2.inOut", stagger: 0.2 }, 0.7)
+    .to(".mono-l", { fillOpacity: 1, duration: 0.8, ease: "power1.out" }, 1.4);
+}
+
 // intro: cover subtle entrance
 gsap.set(".face-inner > *, .seal-hint", { autoAlpha: 0 });
 gsap.set("#seal", { scale: 0, rotation: -120 });
@@ -200,6 +210,7 @@ Promise.race([Promise.all([document.fonts ? document.fonts.ready : 0, paperReady
   gsap.timeline({ defaults: { ease: "power3.out" } })
     .fromTo(".face-inner > *", { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: 1.2, stagger: 0.2 }, 0.1)
     .to("#seal", { scale: 1, rotation: 0, duration: 1.2, ease: "back.out(1.6)" }, 0.6)
+    .add(drawMonogram, 1.2)
     .to(".seal-hint", { autoAlpha: 1, duration: 1 }, 1.4);
 });
 
