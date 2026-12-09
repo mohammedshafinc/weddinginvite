@@ -199,11 +199,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 /* closing */
 .foot{margin-top:clamp(56px,14vh,110px)}
 .insha{font-family:var(--arabic);font-weight:700;font-size:clamp(44px,12vw,60px);font-size:clamp(44px,12cqw,60px);line-height:1.5;color:var(--maroon)}
-.bouquet{display:block;width:clamp(140px,40vw,190px);width:clamp(140px,40cqw,190px);height:auto;margin:10px auto 0}
-.bq-fill{fill:var(--maroon)}
-.bq-eye{fill:var(--cream)}
-.bq-st{fill:none;stroke:var(--maroon);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.bq-bow{stroke-width:2}
+.bouquet{display:block;width:clamp(120px,34vw,160px);width:clamp(120px,34cqw,160px);height:auto;margin:14px auto 0}
 .foot-names{font-family:var(--script);font-size:44px;color:var(--ink);margin-top:22px}
 .foot-names span{font-size:.7em;color:var(--maroon)}
 .foot-note{font-style:italic;font-size:17px;color:#6b5a4c;margin-top:2px}

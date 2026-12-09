@@ -299,12 +299,6 @@ gsap.utils.toArray(".s3-up").forEach((el) =>
   gsap.from(el, { y: 40, autoAlpha: 0, duration: 1.1, ease: "power3.out", scrollTrigger: { trigger: el, start: "top 88%" } }));
 gsap.from(".cd", { y: 24, autoAlpha: 0, duration: 0.9, stagger: 0.12, ease: "power3.out", scrollTrigger: { trigger: ".countdown", start: "top 88%" } });
 
-// bouquet draws its stems + bow, then the blooms open
-$$(".bouquet .bq-st path").forEach((p) => { const L = p.getTotalLength(); gsap.set(p, { strokeDasharray: L, strokeDashoffset: L }); });
-gsap.timeline({ scrollTrigger: { trigger: ".bouquet", start: "top 88%" } })
-  .to(".bouquet .bq-st path", { strokeDashoffset: 0, duration: 1.6, stagger: 0.05, ease: "power2.inOut" })
-  .from(".bouquet .bq-fill use", { scale: 0, autoAlpha: 0, transformOrigin: "50% 50%", transformBox: "fill-box", duration: 0.8, stagger: 0.08, ease: "back.out(2)" }, 0.8);
-
 (function countdown() {
   const target = new Date(CONFIG.start).getTime();
   const els = { d: $('[data-u="d"]'), h: $('[data-u="h"]'), m: $('[data-u="m"]'), s: $('[data-u="s"]') };
