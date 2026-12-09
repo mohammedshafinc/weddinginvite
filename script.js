@@ -3,9 +3,9 @@
    Edit the details below — everything else updates itself.
    ========================================================= */
 const CONFIG = {
-  start: "2026-12-24T11:00:00+05:30",  // date + time of the Nikkah (used for countdown & calendar)
+  start: "2026-12-24T10:00:00+05:30",  // date + time of the Nikkah (used for countdown & calendar)
   durationHours: 3,
-  timeLabel: "",                       // e.g. "11:00 AM onwards" — leave "" to show "Time to be shared soon"
+  timeLabel: "10:00 AM onwards", // e.g. "11:00 AM onwards" — leave "" to show "Time to be shared soon"
   venueName: "Kalathingal Auditorium",  // e.g. "Al-Noor Convention Centre"
   venueAddress: "Eriyad, Wandoor",  // e.g. "MG Road, Kochi, Kerala"
   mapUrl: "https://share.google/5v6b6uTyKvC4Wc8K7",  // Google Maps share link — button hides when empty
@@ -234,10 +234,10 @@ gsap.timeline({ scrollTrigger: { trigger: ".cert", start: "top 75%" }, defaults:
   .from(".scratch-wrap", { autoAlpha: 0, y: 24, duration: 1, onStart: initScratch }, 6.2)
   .add(() => gsap.to(".heart", { scale: 1.18, duration: 0.45, yoyo: true, repeat: -1, repeatDelay: 0.6, ease: "power1.inOut", transformOrigin: "50% 60%" }));
 
-// signatures + rings + couple
-$$(".ring").forEach((r) => { const L = r.getTotalLength(); gsap.set(r, { strokeDasharray: L, strokeDashoffset: L }); });
-gsap.timeline({ scrollTrigger: { trigger: ".signs", start: "top 85%" } })
-  .to(".ring", { strokeDashoffset: 0, duration: 1.6, ease: "power2.inOut", stagger: 0.3 });
+// verse
+gsap.timeline({ scrollTrigger: { trigger: ".verse", start: "top 85%" } })
+  .from(".verse .orn", { scaleX: 0, duration: 1, ease: "power2.inOut" })
+  .from(".verse blockquote, .verse figcaption", { y: 16, autoAlpha: 0, duration: 1, stagger: 0.25, ease: "power3.out" }, 0.3);
 
 gsap.timeline({ scrollTrigger: { trigger: ".cert-foot", start: "top 85%" } })
   .from(".bfl", { scale: 0, rotation: 90, autoAlpha: 0, duration: 1.6, stagger: 0.15, ease: "back.out(1.3)", transformOrigin: "50% 60%" })
