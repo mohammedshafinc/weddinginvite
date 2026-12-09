@@ -9,6 +9,8 @@ const CONFIG = {
   venueName: "Kalathingal Auditorium",  // e.g. "Al-Noor Convention Centre"
   venueAddress: "Eriyad, Wandoor",  // e.g. "MG Road, Kochi, Kerala"
   mapUrl: "https://share.google/5v6b6uTyKvC4Wc8K7",  // Google Maps share link — button hides when empty
+  musicUrl: "assets/song.mp3",  // background song — the music button hides itself if the file is missing
+  musicStart: 25,  // seconds — the song starts (and loops back) from here
   rsvpWhatsApp: "",                    // e.g. "919876543210" (country code, no +). Leave "" for on-page reply only
 };
 
@@ -198,8 +200,45 @@ gsap.to(".hero .col", { yPercent: -8, autoAlpha: 0.2, ease: "none", scrollTrigge
    COVER · wax seal + doors
    ========================================================= */
 let opened = false;
+/* ---------- background music ---------- */
+const Music = (() => {
+  const a = $("#bgm"), btn = $("#music-btn");
+  let ok = !!CONFIG.musicUrl, wanted = false;
+  if (!ok) return { start() {} };
+  a.src = CONFIG.musicUrl + "#t=" + CONFIG.musicStart;
+  const toStart = () => { if (a.currentTime < CONFIG.musicStart - 1) a.currentTime = CONFIG.musicStart; };
+  a.addEventListener("loadedmetadata", toStart);
+  a.addEventListener("ended", () => { a.currentTime = CONFIG.musicStart; a.play().catch(() => {}); });
+  a.addEventListener("error", () => { ok = false; btn.hidden = true; });
+  a.addEventListener("play", () => btn.classList.add("on"));
+  a.addEventListener("pause", () => btn.classList.remove("on"));
+  const play = () => {
+    toStart();
+    a.volume = 0;
+    const p = a.play();
+    gsap.to(a, { volume: 0.8, duration: 2.5, ease: "none" }); // ignored on iPhone, harmless
+    return p && p.catch(() => {});
+  };
+  btn.addEventListener("click", () => {
+    if (a.paused) { wanted = true; play(); } else { wanted = false; a.pause(); }
+  });
+  // pause when the phone locks / tab is hidden, resume on return
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) a.pause(); else if (wanted) a.play().catch(() => {});
+  });
+  return {
+    start() { // must run inside the seal tap so browsers allow sound
+      if (!ok) return;
+      wanted = true;
+      play();
+      gsap.to(btn, { autoAlpha: 1, delay: 2.4, duration: 0.8, onStart: () => (btn.hidden = !ok) });
+    },
+  };
+})();
+
 function openInvite() {
   if (opened) return; opened = true;
+  Music.start();
   buzz([18, 40, 30]);
   const r = $("#seal").getBoundingClientRect();
   heartBurst(r.left + r.width / 2, r.top + r.height / 2, 18, ["#e3c27e", "#b8893b", "#a83246"]);
