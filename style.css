@@ -112,8 +112,10 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 
 /* ---------------- section 2 certificate ---------------- */
 .nikkah{padding:0;background:linear-gradient(180deg,#ebe0cf 0%,#e6d9c5 100%)}
-.cert{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:url(assets/paper.jpg) center/100% 100% no-repeat,var(--paper);
+.cert{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;
+  background:radial-gradient(ellipse at 50% 40%,#fbf7f0 0%,var(--cream) 55%,#ebe0cf 100%);
   overflow:hidden}
+.cert::before{content:"";position:absolute;inset:14px;border:1px solid rgba(184,137,59,.35);pointer-events:none;border-radius:4px;z-index:1}
 .cert-in{position:relative;z-index:2;flex:1;width:100%;max-width:640px;margin:0 auto;display:flex;flex-direction:column;justify-content:center;padding:clamp(70px,14vw,110px) clamp(34px,10vw,80px) 10px;padding:clamp(70px,14cqw,110px) clamp(34px,10cqw,80px) 10px;text-align:center}
 .dua{width:min(100%,430px)}
 .blessing{font-family:var(--sans);font-weight:400;font-size:clamp(12.5px,3.4cqw,14px);line-height:1.75;color:#3d2e2a;margin:18px auto 0;max-width:440px}
