@@ -88,7 +88,8 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 
 /* ---------------- section 1 hero ---------------- */
 .hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:calc(80px + env(safe-area-inset-top)) 0 110px;
-  background:radial-gradient(ellipse at 50% 40%,#fbf7f0 0%,var(--cream) 55%,#ebe0cf 100%)}
+  background:radial-gradient(ellipse 80% 100vh at 50% 45vh,#fbf7f0 0%,var(--cream) 55%,#ebe0cf 100%) no-repeat #ebe0cf;
+  background:radial-gradient(ellipse 80% 100svh at 50% 45svh,#fbf7f0 0%,var(--cream) 55%,#ebe0cf 100%) no-repeat #ebe0cf}
 .hero::before{content:"";position:absolute;inset:14px;border:1px solid rgba(184,137,59,.35);pointer-events:none;border-radius:4px}
 .bismillah{width:min(70vw,330px);width:min(70cqw,330px);filter:drop-shadow(0 1px 0 rgba(255,255,255,.6)) drop-shadow(0 2px 6px rgba(120,80,20,.25))}
 .trans{font-style:italic;font-size:16px;color:#6b5a4c;margin-top:14px}
@@ -111,9 +112,10 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .fl-bl2{width:30%;bottom:8%;left:-12%;filter:brightness(.85)}
 
 /* ---------------- section 2 certificate ---------------- */
-.nikkah{padding:0;background:linear-gradient(180deg,#ebe0cf 0%,#e6d9c5 100%)}
+.nikkah{padding:0;background:#ebe0cf}
 .cert{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;
-  background:radial-gradient(ellipse at 50% 40%,#fbf7f0 0%,var(--cream) 55%,#ebe0cf 100%);
+  background:radial-gradient(ellipse 80% 100vh at 50% 45vh,#fbf7f0 0%,var(--cream) 55%,#ebe0cf 100%) no-repeat #ebe0cf;
+  background:radial-gradient(ellipse 80% 100svh at 50% 45svh,#fbf7f0 0%,var(--cream) 55%,#ebe0cf 100%) no-repeat #ebe0cf;
   overflow:hidden}
 .cert::before{content:"";position:absolute;inset:14px;border:1px solid rgba(184,137,59,.35);pointer-events:none;border-radius:4px;z-index:1}
 .cert-in{position:relative;z-index:2;flex:1;width:100%;max-width:640px;margin:0 auto;display:flex;flex-direction:column;justify-content:center;padding:clamp(70px,14vw,110px) clamp(34px,10vw,80px) 10px;padding:clamp(70px,14cqw,110px) clamp(34px,10cqw,80px) 10px;text-align:center}
