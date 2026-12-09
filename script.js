@@ -287,7 +287,7 @@ Promise.race([Promise.all([document.fonts ? document.fonts.ready : 0, paperReady
    ========================================================= */
 const blessWords = splitWords($(".s2-words"));
 gsap.set(".dua", { clipPath: "inset(-10% 0% -10% 100%)" });
-gsap.set(".sig-name", { clipPath: "inset(-30% 100% -30% 0%)" });
+gsap.set(".sig-name", { clipPath: "inset(-30% 0% -30% 100%)" }); // Arabic: reveal right → left
 
 gsap.timeline({ scrollTrigger: { trigger: ".cert", start: "top 75%" }, defaults: { ease: "power3.out" } })
   .from(".cert-in", { autoAlpha: 0, duration: 1 })
@@ -295,8 +295,10 @@ gsap.timeline({ scrollTrigger: { trigger: ".cert", start: "top 75%" }, defaults:
   .to(".dua", { clipPath: "inset(-10% 0% -10% 0%)", duration: 2, ease: "power2.inOut" }, 0.5)
   .from(blessWords, { autoAlpha: 0, y: 10, filter: "blur(4px)", duration: 0.6, stagger: 0.025 }, 1.6)
   .to(".sig-1", { clipPath: "inset(-30% 0% -30% 0%)", duration: 1.6, ease: "power1.inOut" }, 3.3)
+  .from(".sig-en.e1", { autoAlpha: 0, y: 6, duration: 0.8 }, 4.4)
   .from(".heart", { scale: 0, autoAlpha: 0, duration: 0.8, ease: "back.out(3)" }, 4.6)
   .to(".sig-2", { clipPath: "inset(-30% 0% -30% 0%)", duration: 2, ease: "power1.inOut" }, 4.9)
+  .from(".sig-en.e2", { autoAlpha: 0, y: 6, duration: 0.8 }, 6.2)
   .from(".scratch-wrap", { autoAlpha: 0, y: 24, duration: 1, onStart: initScratch }, 6.2)
   .add(() => gsap.to(".heart", { scale: 1.18, duration: 0.45, yoyo: true, repeat: -1, repeatDelay: 0.6, ease: "power1.inOut", transformOrigin: "50% 60%" }));
 
