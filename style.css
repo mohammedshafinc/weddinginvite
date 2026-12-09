@@ -11,7 +11,7 @@
   --serif:"Cormorant Garamond", Georgia, serif;
   --sans:"Montserrat", system-ui, sans-serif;
   --script:"Great Vibes", cursive;
-  --sig:"Mrs Saint Delafield", cursive;
+  --sig:"Imperial Script", cursive;
   --arabic:"Amiri", serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -55,7 +55,9 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .face-kicker{font-family:var(--sans);font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--maroon)}
 .face-names{font-family:var(--script);font-size:clamp(48px,13vw,92px);font-size:clamp(48px,13cqw,92px);color:var(--ink);margin-top:14px;line-height:1.1}
 .face-names span{color:var(--maroon);font-size:.7em}
-.face-date{font-family:var(--serif);letter-spacing:.35em;font-size:15px;color:var(--gold);margin-top:6px}
+.face-date{display:flex;align-items:center;justify-content:center;gap:12px;font-family:var(--serif);font-weight:600;letter-spacing:.24em;font-size:clamp(18px,5.2vw,24px);font-size:clamp(18px,5.2cqw,24px);color:var(--maroon);margin-top:10px;font-variant-numeric:lining-nums;
+  text-shadow:0 0 6px #fbf7f0,0 0 12px #fbf7f0,0 0 18px #fbf7f0;white-space:nowrap}
+.face-date::before,.face-date::after{content:"";width:clamp(22px,8cqw,44px);height:1px;background:var(--gold)}
 
 #seal{position:absolute;left:50%;top:58%;width:132px;height:132px;transform:translate(-50%,-50%);z-index:5;border-radius:50%;outline:none}
 #seal:focus-visible{box-shadow:0 0 0 3px var(--gold-l)}
