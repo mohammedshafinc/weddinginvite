@@ -212,7 +212,7 @@ gsap.set(".dua", { clipPath: "inset(-10% 0% -10% 100%)" });
 gsap.set(".sig-name", { clipPath: "inset(-30% 100% -30% 0%)" });
 
 gsap.timeline({ scrollTrigger: { trigger: ".cert", start: "top 75%" }, defaults: { ease: "power3.out" } })
-  .from(".cert", { y: 80, autoAlpha: 0, duration: 1.2 })
+  .from(".cert-in", { autoAlpha: 0, duration: 1 })
   .from(".cfl", { scale: 0, rotation: -80, autoAlpha: 0, duration: 1.6, stagger: 0.2, ease: "back.out(1.4)" }, 0.3)
   .to(".dua", { clipPath: "inset(-10% 0% -10% 0%)", duration: 2, ease: "power2.inOut" }, 0.5)
   .from(blessWords, { autoAlpha: 0, y: 10, filter: "blur(4px)", duration: 0.6, stagger: 0.025 }, 1.6)

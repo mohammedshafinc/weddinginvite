@@ -109,10 +109,10 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .fl-bl2{width:30%;bottom:8%;left:-12%;filter:brightness(.85)}
 
 /* ---------------- section 2 certificate ---------------- */
-.nikkah{padding:70px 14px 0;background:linear-gradient(180deg,#ebe0cf 0%,#e6d9c5 100%)}
-.cert{position:relative;max-width:620px;margin:0 auto;background:url(assets/paper.jpg) center/100% 100% no-repeat,var(--paper);
-  box-shadow:0 30px 60px -20px rgba(77,12,24,.35),0 2px 6px rgba(0,0,0,.08);border-radius:3px;overflow:hidden}
-.cert-in{position:relative;z-index:2;padding:clamp(70px,14vw,110px) clamp(34px,10vw,80px) 10px;padding:clamp(70px,14cqw,110px) clamp(34px,10cqw,80px) 10px;text-align:center}
+.nikkah{padding:0;background:linear-gradient(180deg,#ebe0cf 0%,#e6d9c5 100%)}
+.cert{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:url(assets/paper.jpg) center/100% 100% no-repeat,var(--paper);
+  overflow:hidden}
+.cert-in{position:relative;z-index:2;flex:1;width:100%;max-width:640px;margin:0 auto;display:flex;flex-direction:column;justify-content:center;padding:clamp(70px,14vw,110px) clamp(34px,10vw,80px) 10px;padding:clamp(70px,14cqw,110px) clamp(34px,10cqw,80px) 10px;text-align:center}
 .dua{width:min(100%,430px)}
 .blessing{font-family:var(--sans);font-weight:400;font-size:clamp(12.5px,3.4cqw,14px);line-height:1.75;color:#3d2e2a;margin:18px auto 0;max-width:440px}
 .blessing em{font-style:normal;font-weight:500;color:var(--maroon)}
@@ -207,14 +207,9 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
   .seal-mono{font-size:34px}
   .seal-hint{top:calc(66% + 56px)}
 }
-/* ---------------- larger screens: phone-width card ---------------- */
-@media (min-width:560px){
-  :root{--appw:480px}
-  body{background:#1f050b radial-gradient(ellipse at 50% 30%,#5a1020 0%,#2e0710 60%,#1a0408 100%) fixed}
-  main{max-width:480px;margin:0 auto;box-shadow:0 0 80px rgba(0,0,0,.55)}
-  #cover{left:50%;transform:translateX(-50%);box-shadow:0 0 80px rgba(0,0,0,.55)}
-  #petals{left:50%;width:480px;transform:translateX(-50%)}
-}
 
 p,h1,h2,h3{text-wrap:balance}
 .blessing{text-wrap:pretty}
+
+/* clear capital "A" for Ansib (Great Vibes draws it like a lowercase a) */
+.capA{font-family:"Allura",cursive;font-weight:400;font-size:1.12em;line-height:0;color:inherit;margin-right:.02em}
