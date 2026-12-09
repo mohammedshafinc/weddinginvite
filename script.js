@@ -62,6 +62,35 @@ function heartBurst(x, y, n = 14, colors = ["#7a1f2b", "#b8893b", "#a83246"]) {
   }
 }
 
+/* ---------- tap anywhere: petals burst out, then flutter down ---------- */
+const PETAL_TONES = [["#b8394b", "#6e1423"], ["#9e2638", "#5e0c1b"], ["#8a1c2c", "#4a0814"], ["#d9a5a0", "#9e4a55"]];
+function petalBurst(x, y, n = 9) {
+  const fx = $("#fx");
+  if (fx.childElementCount > 90) return; // keep rapid tapping cheap
+  for (let i = 0; i < n; i++) {
+    const p = document.createElement("span");
+    const [c1, c2] = PETAL_TONES[(Math.random() * PETAL_TONES.length) | 0];
+    p.className = "fx-petal";
+    p.style.background = `linear-gradient(135deg, ${c1}, ${c2})`;
+    fx.appendChild(p);
+    const a = -Math.PI / 2 + (Math.random() - 0.5) * Math.PI * 1.6; // mostly upward fan
+    const d = 50 + Math.random() * 90, s = 0.6 + Math.random() * 0.8;
+    const bx = x + Math.cos(a) * d, by = y + Math.sin(a) * d;
+    const fall = 140 + Math.random() * 160, drift = gsap.utils.random(-60, 60);
+    gsap.set(p, { x, y, xPercent: -50, yPercent: -50, scale: 0, rotation: Math.random() * 360 });
+    gsap.timeline({ onComplete: () => p.remove() })
+      .to(p, { x: bx, y: by, scale: s, rotation: "+=" + gsap.utils.random(-180, 180), duration: 0.55, ease: "power3.out" })
+      .to(p, { y: by + fall, duration: 1.8 + Math.random(), ease: "sine.in" }, 0.55)
+      .to(p, { x: bx + drift, rotation: "+=" + gsap.utils.random(-240, 240), rotationX: gsap.utils.random(-160, 160), duration: 1.8 + Math.random(), ease: "sine.inOut" }, 0.55)
+      .to(p, { opacity: 0, duration: 0.7 }, ">-0.8");
+  }
+}
+addEventListener("pointerdown", (e) => {
+  if (document.body.classList.contains("locked") || reduce) return;          // not on the sealed cover
+  if (e.target.closest("#scratch-canvas, button, a")) return;                // those have their own feedback
+  petalBurst(e.clientX, e.clientY);
+}, { passive: true });
+
 /* ---------- details from CONFIG ---------- */
 (function fillDetails() {
   $("#ev-time").textContent = CONFIG.timeLabel || "Time to be shared soon";

@@ -34,6 +34,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 #petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
 #fx{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
 .fx-heart{position:absolute;left:0;top:0;color:var(--maroon);font-size:18px;line-height:1;will-change:transform}
+.fx-petal{position:absolute;left:0;top:0;width:15px;height:20px;border-radius:80% 0 80% 0;will-change:transform,opacity;box-shadow:inset -2px -2px 4px rgba(0,0,0,.18)}
 
 /* ---------------- cover / doors ---------------- */
 #cover{position:fixed;top:0;bottom:0;left:0;width:var(--appw);z-index:100;touch-action:none;perspective:1800px;overflow:hidden;background:var(--maroon-dd)}
@@ -123,7 +124,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .sec.nikkah,.nikkah .cert{overflow-x:clip;overflow-y:visible}
 .cert::before{content:"";position:absolute;inset:14px;border:1px solid rgba(184,137,59,.35);pointer-events:none;border-radius:4px;z-index:1}
 .cert-in{position:relative;z-index:2;flex:1;width:100%;max-width:640px;margin:0 auto;display:flex;flex-direction:column;justify-content:center;padding:clamp(70px,14vw,110px) clamp(34px,10vw,80px) 10px;padding:clamp(70px,14cqw,110px) clamp(34px,10cqw,80px) 10px;text-align:center}
-.dua{width:min(100%,430px)}
+.dua{width:min(86%,370px)}
 .blessing{font-family:var(--sans);font-weight:400;font-size:clamp(12.5px,3.4cqw,14px);line-height:1.75;color:#3d2e2a;margin:18px auto 0;max-width:440px}
 .blessing em{font-style:normal;font-weight:500;color:var(--maroon)}
 .certify{font-family:var(--sans);font-size:clamp(11px,3vw,14px);font-size:clamp(11px,3cqw,14px);letter-spacing:.12em;text-transform:uppercase;margin-top:28px;color:var(--ink)}
@@ -194,7 +195,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 
 /* closing */
 .foot{margin-top:clamp(56px,14vh,110px)}
-.insha{font-family:var(--arabic);font-weight:700;font-size:clamp(44px,12vw,60px);font-size:clamp(44px,12cqw,60px);line-height:1.5;color:var(--maroon)}
+.insha{font-family:var(--arabic);font-weight:700;font-size:clamp(44px,12vw,60px);font-size:clamp(44px,12cqw,60px);line-height:1.5;color:var(--maroon);word-spacing:-.18em}
 .bouquet{display:block;width:clamp(120px,34vw,160px);width:clamp(120px,34cqw,160px);height:auto;margin:14px auto 0}
 .foot-names{font-family:var(--script);font-size:44px;color:var(--ink);margin-top:22px}
 .foot-names span{font-size:.7em;color:var(--maroon)}
