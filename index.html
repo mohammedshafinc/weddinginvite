@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Nikkah · Shana &amp; Ansib · 24 December 2026</title>
+<meta name="description" content="With the blessings of Allah, you are invited to the Nikkah of Shana Binu & Mohammed Ansib — 24 December 2026." />
+<meta name="theme-color" content="#5a1020" />
+<meta name="format-detection" content="telephone=no" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<!-- Link preview (WhatsApp / Instagram / iMessage). After deploying, change og:image + og:url to full https:// links -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Nikkah · Shana &amp; Ansib" />
+<meta property="og:description" content="With the blessings of Allah, you are invited · Thursday, 24 December 2026" />
+<meta property="og:image" content="assets/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 29'%3E%3Cpath fill='%237a1f2b' d='M16 28.5S1 19.6 1 9.3C1 4.6 4.6 1 9 1c3 0 5.6 1.7 7 4.2C17.4 2.7 20 1 23 1c4.4 0 8 3.6 8 8.3 0 10.3-15 19.2-15 19.2z'/%3E%3C/svg%3E" />
+<link rel="preload" as="image" href="assets/paper.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Mrs+Saint+Delafield&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+
+<!-- ============ PETALS ============ -->
+<canvas id="petals" aria-hidden="true"></canvas>
+
+<!-- ============ COVER / DOORS ============ -->
+<div id="cover" role="dialog" aria-label="Wedding invitation cover">
+  <div class="door door-l"><div class="face"></div><span class="shade"></span></div>
+  <div class="door door-r"><div class="face"></div><span class="shade"></span></div>
+
+  <template id="face-tpl">
+    <div class="face-frame">
+      <div class="face-inner">
+        <p class="face-kicker">You are cordially invited</p>
+        <p class="face-names">Shana <span>&amp;</span> Ansib</p>
+        <p class="face-date">24 · 12 · 2026</p>
+      </div>
+    </div>
+  </template>
+
+  <button id="seal" aria-label="Open invitation">
+    <span class="seal-ring"></span>
+    <span class="seal-body">
+      <span class="seal-mono">S<i>&amp;</i>A</span>
+    </span>
+  </button>
+  <p class="seal-hint">Tap the seal to open</p>
+</div>
+
+<main id="main">
+
+  <!-- ============ SECTION 1 · BISMILLAH / HERO ============ -->
+  <section id="s1" class="sec hero">
+    <img class="fl fl-tr" src="assets/flower.png" alt="" />
+    <img class="fl fl-tr2" src="assets/flower.png" alt="" />
+    <img class="fl fl-bl" src="assets/flower.png" alt="" />
+    <img class="fl fl-bl2" src="assets/flower.png" alt="" />
+
+    <div class="col">
+      <img class="calli bismillah" src="assets/bismillah.png" alt="Bismillah ir-Rahman ir-Rahim" />
+      <p class="trans h-fade">In the name of Allah, the Most Gracious, the Most Merciful</p>
+
+      <div class="orn h-fade" aria-hidden="true">
+        <svg viewBox="0 0 220 20"><path d="M2 10 H88 M132 10 H218" /><path d="M110 2 L118 10 L110 18 L102 10 Z" /><circle cx="94" cy="10" r="2"/><circle cx="126" cy="10" r="2"/></svg>
+      </div>
+
+      <p class="eyebrow h-fade">Together with their families</p>
+
+      <h1 class="hero-names">
+        <span class="hn hn1">Shana Binu</span>
+        <span class="hn-amp">&amp;</span>
+        <span class="hn hn2">Mohammed Ansib</span>
+      </h1>
+
+      <p class="lead h-words">request the honour of your presence as they begin their journey together in the sacred bond of Nikkah</p>
+
+      <div class="hero-date h-fade">
+        <span>Thursday</span>
+        <b>24</b>
+        <span>December 2026</span>
+      </div>
+    </div>
+
+    <div class="scroll-cue h-fade" aria-hidden="true">
+      <span>Scroll</span>
+      <i></i>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 2 · NIKKAH CERTIFICATE ============ -->
+  <section id="s2" class="sec nikkah">
+    <div class="cert">
+      <img class="cfl cfl-tr" src="assets/flower.png" alt="" />
+      <img class="cfl cfl-tr2" src="assets/flower.png" alt="" />
+
+      <div class="cert-in">
+        <img class="calli dua" src="assets/dua.png" alt="Barakallahu lakuma wa baraka alaykuma wa jama'a baynakuma fi khayr" />
+        <p class="blessing s2-words">May Allah bless this beautiful union with love, mercy and endless barakah. May He fill their hearts with peace, guide them through every chapter of life, and keep their bond strong in faith and love. <em>Ameen.</em></p>
+
+        <p class="certify s2-chars">This agreement is to certify the Nikkah of</p>
+
+        <div class="sig">
+          <span class="sig-name sig-1">Shana Binu</span>
+          <svg class="heart" viewBox="0 0 32 29" aria-hidden="true"><path d="M16 28.5S1 19.6 1 9.3C1 4.6 4.6 1 9 1c3 0 5.6 1.7 7 4.2C17.4 2.7 20 1 23 1c4.4 0 8 3.6 8 8.3 0 10.3-15 19.2-15 19.2z"/></svg>
+          <span class="sig-name sig-2">Mohammed Ansib</span>
+        </div>
+
+        <div class="scratch-wrap">
+          <p class="scratch-label">Scratch to discover the date</p>
+          <div class="scratch" id="scratch">
+            <div class="scratch-under">
+              <span class="ar-date" lang="ar"><span>٢٤</span><i>/</i><span>١٢</span><i>/</i><span>٢٠٢٦</span></span>
+              <span class="en-date">24 · December · 2026</span>
+            </div>
+            <canvas id="scratch-canvas" aria-label="Scratch area hiding the wedding date"></canvas>
+          </div>
+          <button class="link-btn" id="reveal-btn" type="button">or tap to reveal</button>
+        </div>
+
+        <div class="signs">
+          <svg class="rings" viewBox="0 0 120 70" aria-hidden="true">
+            <circle class="ring r1" cx="46" cy="40" r="22"/>
+            <circle class="ring r2" cx="74" cy="40" r="22"/>
+            <path class="ring gem" d="M74 18 l-6 -8 h12 z"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cert-foot">
+        <img class="bfl bfl-1" src="assets/flower.png" alt="" />
+        <img class="bfl bfl-2" src="assets/flower.png" alt="" />
+        <img class="bfl bfl-3" src="assets/flower.png" alt="" />
+        <img class="couple" src="assets/couple.png" alt="Illustration of the bride and groom holding hands" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 3 · SAVE THE DATE / DETAILS / RSVP ============ -->
+  <section id="s3" class="sec details">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="col">
+      <p class="eyebrow light s3-up">Insha Allah</p>
+      <h2 class="script-h s3-up">Save the Date</h2>
+
+      <div class="countdown s3-up" id="countdown">
+        <div class="cd"><b data-u="d">00</b><span>Days</span></div>
+        <div class="cd"><b data-u="h">00</b><span>Hours</span></div>
+        <div class="cd"><b data-u="m">00</b><span>Minutes</span></div>
+        <div class="cd"><b data-u="s">00</b><span>Seconds</span></div>
+      </div>
+      <p class="cd-done" id="cd-done" hidden>Alhamdulillah — the blessed day is here.</p>
+
+      <div class="event s3-card">
+        <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+        <h3>The Nikkah</h3>
+        <div class="ev-row">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+          <div><b>Thursday, 24 December 2026</b><span id="ev-time"></span></div>
+        </div>
+        <div class="ev-row">
+          <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <div><b id="ev-venue"></b><span id="ev-addr"></span></div>
+        </div>
+        <div class="ev-btns">
+          <a class="btn" id="map-btn" target="_blank" rel="noopener">View on map</a>
+          <a class="btn ghost" id="cal-btn" target="_blank" rel="noopener">Add to calendar</a>
+        </div>
+      </div>
+
+      <div class="rsvp s3-card">
+        <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+        <h3>RSVP</h3>
+        <p>Will you be joining us?</p>
+        <div class="rsvp-btns">
+          <button class="btn" data-rsvp="yes" type="button">Yes, Insha Allah!</button>
+          <button class="btn ghost" data-rsvp="no" type="button">Sorry, I can't make it</button>
+        </div>
+        <p class="rsvp-msg" id="rsvp-msg" aria-live="polite"></p>
+      </div>
+
+      <footer class="foot s3-up">
+        <div class="orn light" aria-hidden="true">
+          <svg viewBox="0 0 220 20"><path d="M2 10 H88 M132 10 H218" /><path d="M110 2 L118 10 L110 18 L102 10 Z" /><circle cx="94" cy="10" r="2"/><circle cx="126" cy="10" r="2"/></svg>
+        </div>
+        <p class="foot-names">Shana <span>&amp;</span> Ansib</p>
+        <p class="foot-note">Your prayers and presence are the most precious gift to us.</p>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<div id="fx" aria-hidden="true"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
